@@ -1,3 +1,29 @@
+**************************************************************************************************************************
+Setup Guide
+
+Create a folder C:\feedback-intake-service
+
+copy frontend folder,
+copy backend folder,
+copy terraform folder,
+env.development,
+env.production
+
+Run backend in one terminal C:\Practice\feedback-intake-service\backend
+
+npm install,
+npm run build,
+npm run start:dev
+
+Run frontend in second terminal C:\Practice\feedback-intake-service\frontend 
+npm install,
+npm run build,
+npm run dev
+
+local URL for UI:http://localhost:5173/,
+local URL for Backend:http://localhost:3000/
+
+**************************************************************************************************************************
 Feedback Intake Service – AWS Deployment
 
 1. Project Overview
